@@ -1,6 +1,7 @@
 {
   "expo": {
     "name": "react-native-expo",
+    "scheme":"react-native-expo",
     "slug": "react-native-expo",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -25,6 +26,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
